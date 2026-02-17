@@ -1,0 +1,11 @@
+faker
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+scikit-learn
+xgboost
+nbformat
+joblib 
+streamlit
